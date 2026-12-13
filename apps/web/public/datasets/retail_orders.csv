@@ -1,0 +1,301 @@
+order_id,region,category,channel,units,unit_price,discount_pct,order_date
+ORD-50001,North America,Home & Kitchen,Partner,1,284.39,15,2025-11-05
+ORD-50002,Europe,Home & Kitchen,Direct Web,2,147.25,15,2025-05-24
+ORD-50003,North America,Sports,Marketplace,2,82.33,0,2025-12-27
+ORD-50004,Asia Pacific,Home & Kitchen,Partner,9,372.08,10,2025-03-01
+ORD-50005,Latin America,Office Supplies,Marketplace,12,215.42,0,2025-10-02
+ORD-50006,Latin America,Home & Kitchen,Partner,5,132.86,20,2025-03-14
+ORD-50007,Latin America,Apparel,Mobile App,8,119.21,0,2025-09-30
+ORD-50008,Europe,Electronics,Mobile App,6,512.95,0,2025-04-25
+ORD-50009,North America,Sports,Marketplace,5,315.62,15,2025-03-14
+ORD-50010,Latin America,Apparel,Partner,2,96.95,10,2025-12-17
+ORD-50011,North America,Electronics,Marketplace,7,1135.45,20,2025-04-04
+ORD-50012,Latin America,Electronics,Marketplace,1,1243.48,10,2025-03-02
+ORD-50013,Latin America,Apparel,Partner,2,126.12,25,2025-01-16
+ORD-50014,North America,Apparel,Mobile App,4,173.96,0,2025-08-19
+ORD-50015,Europe,Sports,Marketplace,12,382.71,25,2025-12-26
+ORD-50016,Asia Pacific,Apparel,Mobile App,10,26.00,0,2025-08-21
+ORD-50017,Europe,Apparel,Direct Web,6,67.31,15,2025-02-07
+ORD-50018,Latin America,Sports,Mobile App,11,424.24,0,2025-02-12
+ORD-50019,Europe,Office Supplies,Mobile App,6,178.86,20,2025-03-18
+ORD-50020,Asia Pacific,Office Supplies,Partner,12,69.45,25,2025-04-30
+ORD-50021,North America,Office Supplies,Marketplace,3,142.59,0,2025-08-19
+ORD-50022,Asia Pacific,Home & Kitchen,Direct Web,9,389.91,0,2025-02-04
+ORD-50023,Europe,Home & Kitchen,Partner,2,304.20,10,2025-08-10
+ORD-50024,North America,Office Supplies,Mobile App,2,32.72,15,2025-06-15
+ORD-50025,Europe,Office Supplies,Partner,4,203.79,15,2025-02-25
+ORD-50026,Asia Pacific,Sports,Direct Web,9,307.60,15,2025-02-25
+ORD-50027,Asia Pacific,Apparel,Direct Web,10,71.29,5,2025-06-22
+ORD-50028,North America,Sports,Direct Web,10,91.10,10,2025-04-19
+ORD-50029,Asia Pacific,Office Supplies,Partner,1,152.41,15,2025-08-07
+ORD-50030,Latin America,Office Supplies,Partner,3,130.54,25,2025-08-23
+ORD-50031,Europe,Home & Kitchen,Partner,3,45.08,10,2025-08-11
+ORD-50032,Europe,Office Supplies,Partner,11,227.98,20,2025-06-30
+ORD-50033,North America,Apparel,Marketplace,1,65.77,0,2025-12-04
+ORD-50034,Asia Pacific,Electronics,Direct Web,9,309.45,0,2025-03-08
+ORD-50035,Asia Pacific,Office Supplies,Marketplace,1,88.99,0,2025-12-21
+ORD-50036,Asia Pacific,Office Supplies,Marketplace,6,161.73,5,2025-12-16
+ORD-50037,Latin America,Office Supplies,Mobile App,6,50.26,0,2025-02-25
+ORD-50038,Latin America,Office Supplies,Mobile App,3,138.97,20,2025-02-06
+ORD-50039,Latin America,Apparel,Direct Web,2,60.29,15,2025-03-25
+ORD-50040,Latin America,Office Supplies,Marketplace,6,88.30,0,2025-06-17
+ORD-50041,Asia Pacific,Home & Kitchen,Mobile App,12,97.91,20,2025-11-03
+ORD-50042,Asia Pacific,Electronics,Direct Web,9,1047.55,5,2025-11-08
+ORD-50043,Latin America,Home & Kitchen,Marketplace,10,220.25,0,2025-10-10
+ORD-50044,Asia Pacific,Apparel,Mobile App,8,176.47,0,2025-05-31
+ORD-50045,Asia Pacific,Electronics,Marketplace,9,177.64,15,2025-06-08
+ORD-50046,Europe,Home & Kitchen,Direct Web,3,388.57,10,2025-08-01
+ORD-50047,North America,Office Supplies,Direct Web,2,188.78,20,2025-07-23
+ORD-50048,Europe,Electronics,Mobile App,5,668.72,0,2025-10-13
+ORD-50049,Europe,Electronics,Direct Web,10,639.11,0,2025-09-30
+ORD-50050,Europe,Electronics,Partner,4,1236.69,25,2025-01-23
+ORD-50051,Europe,Sports,Partner,11,35.96,25,2025-02-17
+ORD-50052,Latin America,Sports,Direct Web,6,45.06,25,2025-10-06
+ORD-50053,Latin America,Sports,Mobile App,10,341.53,20,2025-05-21
+ORD-50054,Asia Pacific,Home & Kitchen,Partner,10,285.05,10,2025-04-27
+ORD-50055,Asia Pacific,Electronics,Partner,11,1123.74,0,2025-05-24
+ORD-50056,Latin America,Sports,Partner,6,110.54,25,2025-06-20
+ORD-50057,Europe,Sports,Mobile App,3,402.56,15,2025-08-11
+ORD-50058,North America,Office Supplies,Direct Web,7,219.69,15,2025-02-25
+ORD-50059,North America,Apparel,Mobile App,5,29.64,5,2025-05-19
+ORD-50060,North America,Home & Kitchen,Mobile App,5,195.54,10,2025-01-24
+ORD-50061,Europe,Apparel,Direct Web,3,98.77,0,2025-11-12
+ORD-50062,Latin America,Electronics,Marketplace,4,186.50,5,2025-09-11
+ORD-50063,North America,Home & Kitchen,Direct Web,5,351.66,0,2025-06-30
+ORD-50064,North America,Sports,Marketplace,10,269.57,0,2025-05-25
+ORD-50065,Europe,Apparel,Mobile App,11,51.37,20,2025-07-13
+ORD-50066,Latin America,Office Supplies,Mobile App,8,208.16,0,2025-04-19
+ORD-50067,Asia Pacific,Office Supplies,Marketplace,8,64.65,5,2025-11-15
+ORD-50068,Asia Pacific,Apparel,Partner,2,93.23,0,2025-11-19
+ORD-50069,Latin America,Home & Kitchen,Marketplace,4,78.49,0,2025-08-04
+ORD-50070,North America,Electronics,Mobile App,10,652.25,5,2025-12-25
+ORD-50071,Asia Pacific,Sports,Direct Web,3,213.78,15,2025-03-27
+ORD-50072,Latin America,Home & Kitchen,Mobile App,3,325.49,5,2025-08-15
+ORD-50073,Latin America,Sports,Marketplace,3,342.38,15,2025-10-06
+ORD-50074,Europe,Electronics,Partner,10,743.48,0,2025-05-25
+ORD-50075,North America,Electronics,Partner,10,264.24,10,2025-03-27
+ORD-50076,Latin America,Apparel,Direct Web,9,121.19,15,2025-11-18
+ORD-50077,Latin America,Home & Kitchen,Partner,3,175.91,0,2025-06-21
+ORD-50078,Europe,Office Supplies,Mobile App,5,259.51,0,2025-06-08
+ORD-50079,Asia Pacific,Sports,Marketplace,9,60.25,5,2025-07-28
+ORD-50080,Asia Pacific,Apparel,Direct Web,5,44.33,0,2025-11-25
+ORD-50081,Asia Pacific,Electronics,Partner,9,1195.43,25,2025-05-25
+ORD-50082,Latin America,Electronics,Mobile App,6,860.47,5,2025-12-29
+ORD-50083,North America,Home & Kitchen,Partner,10,95.98,20,2025-06-04
+ORD-50084,Europe,Apparel,Direct Web,8,74.56,0,2025-10-04
+ORD-50085,Europe,Home & Kitchen,Direct Web,11,92.40,5,2025-05-17
+ORD-50086,Latin America,Electronics,Mobile App,3,257.81,0,2025-01-25
+ORD-50087,North America,Office Supplies,Direct Web,1,66.08,20,2025-03-06
+ORD-50088,North America,Home & Kitchen,Direct Web,7,113.34,25,2025-01-02
+ORD-50089,North America,Office Supplies,Direct Web,10,227.82,0,2025-01-09
+ORD-50090,Asia Pacific,Home & Kitchen,Marketplace,9,348.74,10,2025-10-01
+ORD-50091,Europe,Apparel,Mobile App,7,173.56,25,2025-09-17
+ORD-50092,Latin America,Apparel,Marketplace,7,158.46,0,2025-05-28
+ORD-50093,Latin America,Sports,Mobile App,3,140.91,10,2025-12-12
+ORD-50094,North America,Office Supplies,Marketplace,7,225.12,20,2025-05-20
+ORD-50095,Latin America,Home & Kitchen,Partner,4,323.22,5,2025-08-20
+ORD-50096,Europe,Office Supplies,Mobile App,10,123.37,15,2025-05-03
+ORD-50097,Europe,Apparel,Mobile App,5,149.78,5,2025-06-10
+ORD-50098,Asia Pacific,Home & Kitchen,Marketplace,9,293.99,10,2025-04-15
+ORD-50099,North America,Home & Kitchen,Partner,7,188.85,20,2025-09-03
+ORD-50100,Europe,Apparel,Direct Web,9,58.20,5,2025-01-23
+ORD-50101,Latin America,Home & Kitchen,Marketplace,4,351.95,25,2025-05-23
+ORD-50102,Asia Pacific,Home & Kitchen,Mobile App,4,183.74,25,2025-02-15
+ORD-50103,Asia Pacific,Electronics,Direct Web,11,520.32,0,2025-06-22
+ORD-50104,North America,Sports,Marketplace,10,429.90,25,2025-08-28
+ORD-50105,Asia Pacific,Electronics,Marketplace,8,896.82,25,2025-03-21
+ORD-50106,Europe,Home & Kitchen,Partner,11,266.71,0,2025-12-23
+ORD-50107,North America,Office Supplies,Partner,8,249.74,25,2025-04-27
+ORD-50108,Asia Pacific,Home & Kitchen,Marketplace,10,370.30,0,2025-01-02
+ORD-50109,Asia Pacific,Apparel,Mobile App,7,122.32,20,2025-02-18
+ORD-50110,North America,Home & Kitchen,Mobile App,12,174.65,20,2025-08-31
+ORD-50111,Latin America,Office Supplies,Mobile App,8,208.86,20,2025-08-04
+ORD-50112,North America,Office Supplies,Direct Web,7,64.94,20,2025-06-04
+ORD-50113,North America,Office Supplies,Marketplace,7,67.52,0,2025-02-22
+ORD-50114,Asia Pacific,Electronics,Direct Web,6,563.70,5,2025-07-08
+ORD-50115,North America,Home & Kitchen,Marketplace,2,128.56,10,2025-01-17
+ORD-50116,Latin America,Apparel,Mobile App,1,137.73,0,2025-12-22
+ORD-50117,Europe,Sports,Mobile App,2,93.00,15,2025-05-01
+ORD-50118,Europe,Apparel,Partner,11,30.81,5,2025-01-19
+ORD-50119,Asia Pacific,Apparel,Marketplace,9,47.92,0,2025-09-27
+ORD-50120,Asia Pacific,Electronics,Partner,3,856.22,10,2025-05-26
+ORD-50121,Europe,Office Supplies,Direct Web,11,106.31,0,2025-04-20
+ORD-50122,North America,Home & Kitchen,Mobile App,2,240.47,20,2025-08-28
+ORD-50123,Europe,Home & Kitchen,Direct Web,5,165.77,15,2025-02-21
+ORD-50124,Latin America,Electronics,Marketplace,12,1378.98,5,2025-02-25
+ORD-50125,Latin America,Apparel,Partner,2,127.70,20,2025-07-09
+ORD-50126,Asia Pacific,Apparel,Direct Web,4,184.13,25,2025-05-19
+ORD-50127,Europe,Home & Kitchen,Mobile App,7,167.22,0,2025-04-18
+ORD-50128,Latin America,Office Supplies,Direct Web,10,198.81,20,2025-05-20
+ORD-50129,Latin America,Home & Kitchen,Marketplace,9,70.76,5,2025-09-30
+ORD-50130,Europe,Electronics,Partner,5,1144.44,0,2025-11-07
+ORD-50131,Europe,Electronics,Direct Web,8,718.27,0,2025-07-30
+ORD-50132,Latin America,Home & Kitchen,Partner,4,325.44,25,2025-06-26
+ORD-50133,North America,Sports,Marketplace,8,538.45,25,2025-01-26
+ORD-50134,North America,Office Supplies,Direct Web,2,75.60,20,2025-08-31
+ORD-50135,North America,Electronics,Partner,6,1445.81,20,2025-04-26
+ORD-50136,Latin America,Electronics,Partner,2,387.17,5,2025-07-25
+ORD-50137,Latin America,Apparel,Mobile App,4,129.68,0,2025-11-10
+ORD-50138,Europe,Office Supplies,Mobile App,6,83.47,0,2025-11-17
+ORD-50139,Europe,Electronics,Mobile App,5,535.26,10,2025-05-16
+ORD-50140,Europe,Sports,Marketplace,10,81.48,10,2025-09-11
+ORD-50141,North America,Sports,Marketplace,4,400.24,25,2025-07-11
+ORD-50142,Europe,Apparel,Mobile App,5,183.36,0,2025-11-10
+ORD-50143,North America,Sports,Mobile App,5,536.18,10,2025-12-30
+ORD-50144,North America,Sports,Partner,12,165.16,0,2025-04-18
+ORD-50145,North America,Apparel,Marketplace,2,137.46,25,2025-02-09
+ORD-50146,North America,Electronics,Partner,9,906.46,0,2025-02-06
+ORD-50147,Europe,Sports,Partner,6,407.95,0,2025-10-13
+ORD-50148,Europe,Apparel,Marketplace,5,169.46,10,2025-06-23
+ORD-50149,Latin America,Office Supplies,Direct Web,7,211.72,15,2025-10-15
+ORD-50150,Latin America,Sports,Marketplace,5,82.65,0,2025-07-23
+ORD-50151,Europe,Apparel,Mobile App,2,91.14,10,2025-02-03
+ORD-50152,North America,Office Supplies,Direct Web,5,191.18,0,2025-03-17
+ORD-50153,Latin America,Apparel,Marketplace,1,143.64,20,2025-01-15
+ORD-50154,Asia Pacific,Sports,Direct Web,1,402.84,20,2025-04-07
+ORD-50155,Asia Pacific,Sports,Mobile App,12,194.81,0,2025-06-25
+ORD-50156,North America,Electronics,Partner,2,227.23,0,2025-07-29
+ORD-50157,Europe,Electronics,Marketplace,8,159.30,15,2025-07-19
+ORD-50158,Latin America,Home & Kitchen,Partner,3,297.86,0,2025-06-17
+ORD-50159,North America,Electronics,Mobile App,3,973.25,20,2025-09-20
+ORD-50160,Latin America,Electronics,Marketplace,6,1109.26,15,2025-02-15
+ORD-50161,Latin America,Sports,Partner,3,306.59,10,2025-05-03
+ORD-50162,Europe,Office Supplies,Partner,9,76.51,0,2025-05-21
+ORD-50163,Europe,Apparel,Direct Web,7,89.08,20,2025-05-20
+ORD-50164,North America,Apparel,Mobile App,8,174.79,15,2025-05-02
+ORD-50165,North America,Office Supplies,Marketplace,2,230.56,10,2025-02-26
+ORD-50166,Europe,Office Supplies,Marketplace,1,113.65,15,2025-03-06
+ORD-50167,Asia Pacific,Electronics,Partner,12,892.71,10,2025-10-15
+ORD-50168,Europe,Electronics,Mobile App,8,1373.36,0,2025-12-16
+ORD-50169,Latin America,Office Supplies,Direct Web,4,112.44,25,2025-04-06
+ORD-50170,Europe,Apparel,Mobile App,3,157.34,0,2025-11-05
+ORD-50171,North America,Sports,Direct Web,11,509.42,10,2025-10-15
+ORD-50172,North America,Electronics,Marketplace,2,674.87,25,2025-03-04
+ORD-50173,Europe,Sports,Marketplace,8,381.91,10,2025-05-09
+ORD-50174,North America,Apparel,Marketplace,12,83.86,0,2025-04-11
+ORD-50175,Latin America,Office Supplies,Mobile App,8,225.86,25,2025-03-18
+ORD-50176,Latin America,Electronics,Mobile App,1,949.41,10,2025-12-15
+ORD-50177,Latin America,Apparel,Partner,9,151.41,10,2025-07-19
+ORD-50178,Asia Pacific,Office Supplies,Partner,3,107.91,0,2025-02-06
+ORD-50179,Europe,Sports,Mobile App,9,93.03,15,2025-10-14
+ORD-50180,Asia Pacific,Electronics,Direct Web,11,612.14,10,2025-09-25
+ORD-50181,Asia Pacific,Office Supplies,Mobile App,4,40.14,25,2025-07-02
+ORD-50182,Asia Pacific,Home & Kitchen,Direct Web,8,223.94,25,2025-12-01
+ORD-50183,Asia Pacific,Office Supplies,Marketplace,12,222.17,20,2025-02-09
+ORD-50184,North America,Apparel,Partner,12,54.60,10,2025-10-02
+ORD-50185,North America,Sports,Marketplace,10,111.33,0,2025-03-07
+ORD-50186,Asia Pacific,Electronics,Marketplace,5,431.71,20,2025-10-21
+ORD-50187,Europe,Home & Kitchen,Mobile App,8,203.67,0,2025-07-06
+ORD-50188,North America,Apparel,Mobile App,3,104.04,0,2025-09-27
+ORD-50189,Asia Pacific,Electronics,Partner,1,1298.36,20,2025-08-29
+ORD-50190,Latin America,Sports,Direct Web,10,562.58,25,2025-02-25
+ORD-50191,Asia Pacific,Sports,Marketplace,6,43.46,10,2025-01-30
+ORD-50192,Latin America,Home & Kitchen,Direct Web,3,161.30,5,2025-12-26
+ORD-50193,Europe,Home & Kitchen,Partner,1,71.75,0,2025-03-12
+ORD-50194,Asia Pacific,Electronics,Marketplace,2,1084.43,20,2025-04-10
+ORD-50195,Asia Pacific,Apparel,Direct Web,7,157.03,25,2025-12-23
+ORD-50196,Europe,Office Supplies,Marketplace,2,76.53,0,2025-05-02
+ORD-50197,Europe,Electronics,Direct Web,11,240.29,25,2025-03-24
+ORD-50198,Europe,Home & Kitchen,Marketplace,6,406.81,5,2025-03-30
+ORD-50199,Latin America,Sports,Partner,12,508.54,15,2025-11-28
+ORD-50200,Asia Pacific,Sports,Mobile App,4,72.67,0,2025-02-10
+ORD-50201,North America,Home & Kitchen,Partner,9,297.46,25,2025-08-24
+ORD-50202,Europe,Apparel,Partner,1,73.77,10,2025-12-30
+ORD-50203,Latin America,Electronics,Mobile App,7,514.54,10,2025-05-16
+ORD-50204,North America,Sports,Direct Web,12,330.98,10,2025-12-08
+ORD-50205,Latin America,Sports,Marketplace,6,183.86,15,2025-05-27
+ORD-50206,Asia Pacific,Office Supplies,Direct Web,3,114.35,5,2025-03-16
+ORD-50207,Europe,Home & Kitchen,Direct Web,11,100.69,10,2025-10-09
+ORD-50208,Europe,Apparel,Partner,2,133.31,20,2025-08-10
+ORD-50209,Europe,Office Supplies,Mobile App,9,185.53,25,2025-12-25
+ORD-50210,Europe,Apparel,Partner,1,131.44,20,2025-06-20
+ORD-50211,Europe,Office Supplies,Direct Web,7,99.80,25,2025-12-09
+ORD-50212,Europe,Apparel,Marketplace,11,104.71,20,2025-07-27
+ORD-50213,Europe,Sports,Partner,8,507.73,0,2025-12-15
+ORD-50214,Asia Pacific,Home & Kitchen,Partner,6,274.95,5,2025-11-04
+ORD-50215,North America,Electronics,Direct Web,8,467.56,25,2025-12-08
+ORD-50216,Asia Pacific,Electronics,Direct Web,3,331.27,15,2025-03-01
+ORD-50217,Asia Pacific,Apparel,Direct Web,9,162.96,10,2025-11-01
+ORD-50218,North America,Home & Kitchen,Partner,11,137.84,0,2025-02-02
+ORD-50219,North America,Apparel,Direct Web,9,35.39,0,2025-08-07
+ORD-50220,Europe,Electronics,Direct Web,4,149.42,0,2025-09-23
+ORD-50221,Europe,Office Supplies,Mobile App,2,129.21,5,2025-02-18
+ORD-50222,Latin America,Home & Kitchen,Mobile App,3,404.64,20,2025-05-23
+ORD-50223,North America,Sports,Marketplace,11,409.36,0,2025-08-19
+ORD-50224,North America,Home & Kitchen,Partner,5,170.00,0,2025-06-03
+ORD-50225,Europe,Apparel,Mobile App,10,154.99,0,2025-12-18
+ORD-50226,Asia Pacific,Apparel,Direct Web,10,130.37,0,2025-01-17
+ORD-50227,Asia Pacific,Home & Kitchen,Mobile App,1,260.00,10,2025-02-20
+ORD-50228,North America,Office Supplies,Marketplace,8,112.54,5,2025-07-12
+ORD-50229,Asia Pacific,Office Supplies,Mobile App,8,65.98,25,2025-06-28
+ORD-50230,Asia Pacific,Apparel,Marketplace,2,45.87,0,2025-07-01
+ORD-50231,Asia Pacific,Electronics,Marketplace,1,846.24,10,2025-04-01
+ORD-50232,Europe,Sports,Partner,8,456.02,15,2025-05-21
+ORD-50233,North America,Sports,Marketplace,6,373.44,0,2025-06-03
+ORD-50234,Latin America,Apparel,Partner,8,30.40,0,2025-02-28
+ORD-50235,North America,Office Supplies,Direct Web,11,112.03,10,2025-09-27
+ORD-50236,Asia Pacific,Apparel,Partner,7,119.20,0,2025-02-17
+ORD-50237,Latin America,Home & Kitchen,Partner,3,358.04,0,2025-11-20
+ORD-50238,Latin America,Office Supplies,Marketplace,9,239.97,20,2025-05-01
+ORD-50239,Asia Pacific,Electronics,Marketplace,6,492.30,0,2025-11-07
+ORD-50240,North America,Home & Kitchen,Mobile App,8,42.13,5,2025-11-30
+ORD-50241,Latin America,Apparel,Marketplace,3,55.78,15,2025-03-18
+ORD-50242,Latin America,Apparel,Marketplace,1,123.18,5,2025-03-31
+ORD-50243,Asia Pacific,Apparel,Mobile App,5,115.25,20,2025-05-19
+ORD-50244,Latin America,Home & Kitchen,Direct Web,7,169.20,15,2025-05-04
+ORD-50245,Asia Pacific,Office Supplies,Partner,12,146.58,25,2025-05-01
+ORD-50246,Latin America,Sports,Partner,9,74.56,10,2025-04-19
+ORD-50247,Asia Pacific,Apparel,Mobile App,11,91.22,15,2025-05-16
+ORD-50248,North America,Electronics,Direct Web,12,969.04,0,2025-05-11
+ORD-50249,Europe,Office Supplies,Mobile App,3,235.99,25,2025-11-07
+ORD-50250,Asia Pacific,Sports,Mobile App,10,524.28,25,2025-04-03
+ORD-50251,Asia Pacific,Apparel,Marketplace,8,90.10,15,2025-04-05
+ORD-50252,North America,Home & Kitchen,Marketplace,10,328.56,15,2025-12-26
+ORD-50253,North America,Office Supplies,Direct Web,9,99.61,0,2025-07-26
+ORD-50254,Europe,Sports,Mobile App,10,228.41,15,2025-05-10
+ORD-50255,Asia Pacific,Home & Kitchen,Marketplace,12,38.23,25,2025-08-28
+ORD-50256,North America,Office Supplies,Marketplace,11,249.95,0,2025-12-23
+ORD-50257,Asia Pacific,Sports,Marketplace,4,165.80,0,2025-04-03
+ORD-50258,Latin America,Apparel,Marketplace,3,98.63,0,2025-01-25
+ORD-50259,Europe,Sports,Direct Web,12,490.21,0,2025-01-18
+ORD-50260,North America,Apparel,Direct Web,4,168.62,0,2025-09-19
+ORD-50261,North America,Sports,Mobile App,7,374.21,0,2025-08-11
+ORD-50262,North America,Office Supplies,Mobile App,8,80.88,20,2025-12-05
+ORD-50263,North America,Electronics,Direct Web,7,695.71,25,2025-09-09
+ORD-50264,Latin America,Home & Kitchen,Mobile App,8,249.14,20,2025-07-11
+ORD-50265,Europe,Office Supplies,Marketplace,4,140.29,10,2025-02-18
+ORD-50266,North America,Office Supplies,Mobile App,9,170.34,0,2025-09-30
+ORD-50267,Europe,Office Supplies,Marketplace,7,188.07,25,2025-03-19
+ORD-50268,Asia Pacific,Office Supplies,Partner,2,68.21,15,2025-09-05
+ORD-50269,Asia Pacific,Apparel,Direct Web,11,147.37,5,2025-06-29
+ORD-50270,Asia Pacific,Apparel,Marketplace,5,81.11,10,2025-12-27
+ORD-50271,Europe,Electronics,Mobile App,12,1425.66,15,2025-09-17
+ORD-50272,Latin America,Home & Kitchen,Mobile App,3,414.68,20,2025-02-19
+ORD-50273,Asia Pacific,Apparel,Marketplace,6,153.43,10,2025-09-19
+ORD-50274,Latin America,Sports,Marketplace,12,524.52,5,2025-10-14
+ORD-50275,Europe,Office Supplies,Direct Web,8,60.24,20,2025-10-22
+ORD-50276,North America,Office Supplies,Direct Web,4,237.08,25,2025-05-20
+ORD-50277,Asia Pacific,Home & Kitchen,Mobile App,9,297.13,20,2025-06-18
+ORD-50278,Asia Pacific,Home & Kitchen,Mobile App,6,375.78,0,2025-11-25
+ORD-50279,North America,Electronics,Partner,7,1309.04,0,2025-11-27
+ORD-50280,Latin America,Electronics,Mobile App,8,1414.34,0,2025-02-15
+ORD-50281,Europe,Sports,Partner,3,48.31,0,2025-06-23
+ORD-50282,Latin America,Electronics,Direct Web,7,1218.19,5,2025-04-13
+ORD-50283,Latin America,Sports,Marketplace,3,315.92,10,2025-10-30
+ORD-50284,North America,Sports,Mobile App,12,38.68,15,2025-09-19
+ORD-50285,Latin America,Electronics,Marketplace,9,520.84,25,2025-11-17
+ORD-50286,Asia Pacific,Electronics,Marketplace,5,742.28,0,2025-04-08
+ORD-50287,Europe,Electronics,Mobile App,5,1257.48,5,2025-02-14
+ORD-50288,Latin America,Apparel,Mobile App,11,103.19,20,2025-04-07
+ORD-50289,Asia Pacific,Office Supplies,Partner,1,171.88,0,2025-08-02
+ORD-50290,Europe,Office Supplies,Partner,9,246.35,0,2025-12-25
+ORD-50291,North America,Apparel,Mobile App,5,175.78,25,2025-09-01
+ORD-50292,Europe,Electronics,Direct Web,5,288.02,20,2025-08-19
+ORD-50293,North America,Office Supplies,Marketplace,9,122.41,0,2025-11-11
+ORD-50294,Europe,Apparel,Direct Web,9,35.54,0,2025-10-15
+ORD-50295,Asia Pacific,Home & Kitchen,Marketplace,2,290.64,15,2025-09-14
+ORD-50296,Europe,Apparel,Direct Web,10,35.44,25,2025-12-18
+ORD-50297,Europe,Sports,Marketplace,11,384.82,0,2025-07-26
+ORD-50298,Europe,Office Supplies,Partner,10,87.41,15,2025-11-04
+ORD-50299,Latin America,Apparel,Partner,10,73.62,0,2025-09-26
+ORD-50300,Latin America,Electronics,Partner,4,1287.79,25,2025-03-19
