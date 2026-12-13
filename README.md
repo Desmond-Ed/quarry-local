@@ -4,6 +4,19 @@
 
 ---
 
+## Live Deployment
+
+- **Web Workbench (Cloudflare Workers Static Assets):** https://quarry-local.sluicewall.workers.dev
+- **Stateless Schema-Only Proxy (Cloudflare Workers + Hono):** https://quarry-local-proxy.sluicewall.workers.dev
+- **GitHub Repository:** https://github.com/Desmond-Ed/quarry-local
+
+> **Optional Live LLM Configuration:** The deployed proxy runs out-of-the-box in zero-cost `offline-deterministic` schema-only mode (`LLM_API_KEY` unset). To enable live LLM synthesis via Groq / OpenAI-compatible providers, configure the secret with Wrangler (never commit keys):
+> ```bash
+> pnpm --filter @quarrylocal/proxy exec wrangler secret put LLM_API_KEY
+> ```
+
+---
+
 ## System Architecture
 
 ```mermaid

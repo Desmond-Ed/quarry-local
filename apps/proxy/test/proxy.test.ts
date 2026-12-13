@@ -5,7 +5,7 @@ import { app } from "../src/index.js";
 const MOCK_ENV: ProxyEnv = {
   ENVIRONMENT: "development",
   ALLOWED_ORIGINS:
-    "https://quarry-local.pages.dev,http://localhost:5173,https://quarrylocal.pages.dev",
+    "https://quarry-local.sluicewall.workers.dev,https://quarry-local.pages.dev,http://localhost:5173,https://quarrylocal.pages.dev",
   LLM_BASE_URL: "https://api.groq.com/openai/v1",
   LLM_MODEL: "llama-3.1-8b-instant",
 };
@@ -142,8 +142,9 @@ describe("@quarrylocal/proxy", () => {
     expect(res.status).toBe(403);
   });
 
-  it("allows production and preview Cloudflare Pages origins", async () => {
+  it("allows production and preview Cloudflare origins", async () => {
     for (const origin of [
+      "https://quarry-local.sluicewall.workers.dev",
       "https://quarry-local.pages.dev",
       "https://abc123.quarry-local.pages.dev",
     ]) {
