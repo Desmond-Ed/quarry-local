@@ -3,7 +3,7 @@ import {
   serializeSchemaForPrompt,
   type SynthesizeRequest,
   type SynthesizeResponse,
-} from "@quarrylocal/sql-guard";
+} from "@quarrylocal/sql-guard/schema";
 import type { ProxyEnv } from "./env.js";
 
 interface ChatCompletionsPayload {

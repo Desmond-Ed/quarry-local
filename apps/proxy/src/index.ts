@@ -1,7 +1,7 @@
 import {
   SynthesizeRequestSchema,
   sanitizeSchemaProfile,
-} from "@quarrylocal/sql-guard";
+} from "@quarrylocal/sql-guard/schema";
 import { Hono, type Context } from "hono";
 import type { ProxyEnv } from "./env.js";
 import { callLlmProvider } from "./llm-client.js";

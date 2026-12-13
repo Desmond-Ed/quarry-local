@@ -5,7 +5,7 @@ import {
   type SynthesizeRequest,
   type SynthesizeResponse,
   type TableProfile,
-} from "@quarrylocal/sql-guard";
+} from "@quarrylocal/sql-guard/schema";
 
 const PROVIDER_ID = "offline-deterministic";
 

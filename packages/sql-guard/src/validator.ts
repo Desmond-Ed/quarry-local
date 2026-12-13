@@ -1,4 +1,4 @@
-import NodeSqlParser from "node-sql-parser";
+import NodeSqlParser from "node-sql-parser/build/postgresql";
 import {
   DEFAULT_PREVIEW_LIMIT,
   type SqlAstVerdict,
