@@ -124,41 +124,106 @@ export function arrowTableToRows(table: ArrowTable): {
   return { columns, rows };
 }
 
+export type EngineInitPhase =
+  | "idle"
+  | "selecting_bundle"
+  | "booting_worker"
+  | "connecting"
+  | "ingesting_dataset"
+  | "ready"
+  | "error";
+
+export interface EngineInitProgress {
+  phase: EngineInitPhase;
+  percent: number;
+  label: string;
+}
+
+type ProgressListener = (progress: EngineInitProgress) => void;
+
 class DuckDBEngine {
   private db: duckdb.AsyncDuckDB | null = null;
   private conn: duckdb.AsyncDuckDBConnection | null = null;
   private worker: Worker | null = null;
   private initPromise: Promise<void> | null = null;
   private loadedTables = new Map<string, LoadedDatasetInfo>();
+  private listeners = new Set<ProgressListener>();
+  private progress: EngineInitProgress = {
+    phase: "idle",
+    percent: 0,
+    label: "Preparing local DuckDB-WASM engine...",
+  };
+
+  onInitProgress(listener: ProgressListener): () => void {
+    this.listeners.add(listener);
+    listener(this.progress);
+    return () => {
+      this.listeners.delete(listener);
+    };
+  }
+
+  private emitProgress(phase: EngineInitPhase, percent: number, label: string): void {
+    this.progress = { phase, percent, label };
+    for (const listener of this.listeners) {
+      listener(this.progress);
+    }
+  }
 
   async init(): Promise<void> {
     if (this.db && this.conn) return;
     if (this.initPromise) return this.initPromise;
 
     this.initPromise = (async () => {
-      const bundles = duckdb.getJsDelivrBundles();
-      const bundle = await duckdb.selectBundle(bundles);
-      if (!bundle.mainWorker) {
-        throw new Error("DuckDB-WASM worker bundle URL was not resolved.");
-      }
-      const workerBlobUrl = URL.createObjectURL(
-        new Blob([`importScripts("${bundle.mainWorker}");`], {
-          type: "text/javascript",
-        })
-      );
-      const worker = new Worker(workerBlobUrl);
-      const logger = new duckdb.ConsoleLogger(duckdb.LogLevel.WARNING);
-      const db = new duckdb.AsyncDuckDB(logger, worker);
       try {
-        await db.instantiate(bundle.mainModule, bundle.pthreadWorker);
-      } finally {
-        URL.revokeObjectURL(workerBlobUrl);
-      }
-      const conn = await db.connect();
+        this.emitProgress(
+          "selecting_bundle",
+          15,
+          "Selecting optimal DuckDB-WASM bundle for your browser..."
+        );
+        const bundles = duckdb.getJsDelivrBundles();
+        const bundle = await duckdb.selectBundle(bundles);
+        if (!bundle.mainWorker) {
+          throw new Error("DuckDB-WASM worker bundle URL was not resolved.");
+        }
 
-      this.worker = worker;
-      this.db = db;
-      this.conn = conn;
+        this.emitProgress(
+          "booting_worker",
+          45,
+          "Downloading & instantiating WebAssembly engine in Web Worker..."
+        );
+        const workerBlobUrl = URL.createObjectURL(
+          new Blob([`importScripts("${bundle.mainWorker}");`], {
+            type: "text/javascript",
+          })
+        );
+        const worker = new Worker(workerBlobUrl);
+        const logger = new duckdb.ConsoleLogger(duckdb.LogLevel.WARNING);
+        const db = new duckdb.AsyncDuckDB(logger, worker);
+        try {
+          await db.instantiate(bundle.mainModule, bundle.pthreadWorker);
+        } finally {
+          URL.revokeObjectURL(workerBlobUrl);
+        }
+
+        this.emitProgress(
+          "connecting",
+          75,
+          "Opening isolated in-memory DuckDB connection..."
+        );
+        const conn = await db.connect();
+
+        this.worker = worker;
+        this.db = db;
+        this.conn = conn;
+      } catch (err) {
+        this.initPromise = null;
+        this.emitProgress(
+          "error",
+          0,
+          err instanceof Error ? err.message : "DuckDB-WASM initialization failed."
+        );
+        throw err;
+      }
     })();
 
     return this.initPromise;
@@ -178,6 +243,11 @@ class DuckDBEngine {
   async loadFile(file: File, requestedName?: string): Promise<LoadedDatasetInfo> {
     const { db, conn } = await this.ensureReady();
     const tableName = sanitizeTableName(requestedName ?? file.name);
+    this.emitProgress(
+      "ingesting_dataset",
+      90,
+      `Loading ${file.name} locally into DuckDB memory...`
+    );
     const ext = file.name.split(".").pop()?.toLowerCase() ?? "";
 
     const buffer = new Uint8Array(await file.arrayBuffer());
@@ -209,6 +279,7 @@ class DuckDBEngine {
       profile,
     };
     this.loadedTables.set(tableName, info);
+    this.emitProgress("ready", 100, `DuckDB-WASM ready · ${tableName} loaded`);
     return info;
   }
 
