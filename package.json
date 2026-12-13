@@ -1,0 +1,19 @@
+{
+  "name": "quarry-local",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "benchmark": "tsx benchmarks/text2sql-eval.ts",
+    "dev:proxy": "pnpm --filter @quarrylocal/proxy dev",
+    "dev:web": "pnpm --filter @quarrylocal/web dev"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.0"
+  }
+}
