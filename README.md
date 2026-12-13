@@ -1,5 +1,9 @@
 # QuarryLocal (`quarry-local`)
 
+[![CI](https://github.com/Desmond-Ed/quarry-local/actions/workflows/ci.yml/badge.svg)](https://github.com/Desmond-Ed/quarry-local/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://quarry-local.sluicewall.workers.dev)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Zero-Backend "Chat With Your Data" Workbench** powered by **DuckDB-WASM**, **Dual-Layer SQL AST Guardrails**, **Zero-Row Schema Serialization**, and a **Bounded Self-Healing Agent Loop** — running with **$0 server compute** because the user's browser is the analytical engine.
 
 ---
