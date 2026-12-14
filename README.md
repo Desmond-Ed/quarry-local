@@ -4,7 +4,7 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://quarry-local.sluicewall.workers.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Zero-Upload, Local-First "Chat With Your Data" Workbench** powered by **DuckDB-WASM**, **Dual-Layer SQL AST Guardrails**, **Zero-Row Schema Serialization**, and a **Bounded Self-Healing Agent Loop** — running with **$0 analytical server compute** because all query execution stays inside the user's browser.
+**Zero-Upload, Local-First "Chat With Your Data" Workbench** powered by **DuckDB-WASM**, **Dual-Layer SQL AST Guardrails**, **Zero-Row Schema Serialization**, and a **Bounded Self-Healing Agent Loop**, running with **$0 analytical server compute** because all query execution stays inside the user's browser.
 
 ---
 
@@ -47,7 +47,7 @@ flowchart LR
    - **Layer 1:** Character-level lexer stripping `--` and nested `/* ... */` comments, rejecting stacked `;` statements, DDL/DML/control keywords (`PRAGMA`, `COPY`, `ATTACH`, `INSTALL`, `LOAD`, `DROP`, `DELETE`, `UPDATE`, `INSERT`), external I/O functions (`read_csv*`, `read_parquet*`, `read_json*`, `http_*`, `duckdb_*`), and quoted file/URL sources in `FROM`/`JOIN`.
    - **Layer 2:** Full AST walk via `node-sql-parser` (PostgreSQL dialect) verifying single-statement `SELECT` / `WITH ... SELECT` and enforcing preview `LIMIT 1000`.
 3. **Bounded Self-Healing Agent Loop (`packages/sql-guard/src/self-heal.ts`):** Retries DuckDB binder/syntax errors at most **2 times** (`MAX_REPAIR_ATTEMPTS = 2`) with a per-query timeout, and **aborts immediately (0 retries)** on SQL AST security rejections.
-4. **Stateless Edge Proxy (`apps/proxy`):** Cloudflare Workers + Hono endpoint enforcing strict CORS origins, a 32 KB payload cap (`HTTP 413`), and Zod `.strict()` schema validation—plus a deterministic offline synthesizer when `LLM_API_KEY` is unset.
+4. **Stateless Edge Proxy (`apps/proxy`):** Cloudflare Workers + Hono endpoint enforcing strict CORS origins, a 32 KB payload cap (`HTTP 413`), and Zod `.strict()` schema validation, plus a deterministic offline synthesizer when `LLM_API_KEY` is unset.
 
 ---
 
@@ -77,10 +77,10 @@ pnpm run benchmark
 Run local development servers in two terminals:
 
 ```bash
-# Terminal 1 — Stateless Hono Proxy (http://127.0.0.1:8787)
+# Terminal 1: Stateless Hono Proxy (http://127.0.0.1:8787)
 pnpm dev:proxy
 
-# Terminal 2 — React + DuckDB-WASM Workbench (http://localhost:5173)
+# Terminal 2: React + DuckDB-WASM Workbench (http://localhost:5173)
 pnpm dev:web
 ```
 

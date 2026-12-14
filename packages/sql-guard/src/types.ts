@@ -10,7 +10,7 @@ export const ColumnProfileSchema = z
     nullable: z.boolean(),
     distinctCount: z.number().int().nonnegative().optional(),
     nullPercentage: z.number().min(0).max(100).optional(),
-    // Numeric/Date bounds ONLY — NEVER string sample values
+    // Numeric/Date bounds ONLY; NEVER string sample values
     minNumericOrDate: z.union([z.number(), z.string()]).optional(),
     maxNumericOrDate: z.union([z.number(), z.string()]).optional(),
   })

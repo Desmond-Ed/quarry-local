@@ -1,4 +1,4 @@
-# Milestone 1 Core Specification — QuarryLocal v1.0
+# Milestone 1 Core Specification: QuarryLocal v1.0
 
 ## 1. Objective
 Scaffold the QuarryLocal pnpm monorepo (`packages/sql-guard`, `apps/proxy`, `apps/web`, `benchmarks/`, `migrations/`), freeze the privacy-preserving `DatasetSchemaProfile`, `SqlAstVerdict`, and `ChartSpec` contracts, bundle two synthetic demo CSV datasets, and verify a passing Vitest + `@cloudflare/vitest-pool-workers` + Vite build baseline.
@@ -22,7 +22,7 @@ export const ColumnProfileSchema = z.object({
   nullable: z.boolean(),
   distinctCount: z.number().int().nonnegative().optional(),
   nullPercentage: z.number().min(0).max(100).optional(),
-  // Numeric/Date bounds ONLY — NEVER string sample values
+  // Numeric/Date bounds ONLY; NEVER string sample values
   minNumericOrDate: z.union([z.number(), z.string()]).optional(),
   maxNumericOrDate: z.union([z.number(), z.string()]).optional(),
 });

@@ -279,7 +279,7 @@ function scanSql(input: string): ScanResult | ScanError {
       continue;
     }
 
-    // Dollar-quoted string check ($tag$...) — disallow to prevent quote evasion
+    // Dollar-quoted string check ($tag$...): disallow to prevent quote evasion
     if (ch === "$") {
       return {
         ok: false,

@@ -10,13 +10,13 @@ QuarryLocal is designed around two hard security invariants: **zero raw row exfi
 
 ## 2. Dual-Layer Read-Only SQL AST Guardrail (`packages/sql-guard/src/validator.ts`)
 Prompt injection inside a natural-language question or a compromised upstream LLM response cannot execute arbitrary DuckDB commands because every SQL query passes two independent static checks before `conn.query()`:
-1. **Layer 1 — Deterministic Lexer & Blocklist:**
+1. **Layer 1: Deterministic Lexer & Blocklist**
    - Strips `--` and nested `/* ... */` comments (rejecting unclosed comments, unclosed quotes, and dollar-quoted strings).
    - Rejects multi-statement `;` batches (`MULTI_STATEMENT`).
    - Blocks control, DDL, and DML keywords (`PRAGMA`, `COPY`, `ATTACH`, `DETACH`, `INSTALL`, `LOAD`, `CALL`, `EXPORT`, `IMPORT`, `CREATE`, `DROP`, `ALTER`, `INSERT`, `UPDATE`, `DELETE`, `TRUNCATE`, `MERGE`, `SET`, etc.).
    - Blocks external I/O and DuckDB introspection functions (`read_csv*`, `read_parquet*`, `read_json*`, `http_*`, `glob`, `sqlite_*`, `postgres_*`, `duckdb_*`, `current_setting`, `getenv`, etc.).
    - Blocks quoted file paths and URLs in `FROM`/`JOIN` clauses (`UNQUOTED_FILE_PATH_SOURCE`).
-2. **Layer 2 — `node-sql-parser` (PostgreSQL Dialect) AST Walk:**
+2. **Layer 2: `node-sql-parser` (PostgreSQL Dialect) AST Walk**
    - Verifies a single top-level `select` AST node (no `SELECT ... INTO`).
    - Recursively inspects CTEs (`with`), compound queries (`_next`), and subqueries for any mutating node or blocked function.
    - Enforces a preview bound (`LIMIT 1000` by default) to protect browser memory.

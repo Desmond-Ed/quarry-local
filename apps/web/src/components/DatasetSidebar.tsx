@@ -198,7 +198,7 @@ export function DatasetSidebar({
                   <div className="mt-0.5 truncate font-mono text-[11px] text-slate-500">
                     {hasRange
                       ? `[${String(col.minNumericOrDate)} .. ${String(col.maxNumericOrDate)}]`
-                      : statsParts.join(" · ") || "—"}
+                      : statsParts.join(" · ") || "-"}
                   </div>
                 </li>
               );

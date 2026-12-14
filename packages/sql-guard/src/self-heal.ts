@@ -84,7 +84,7 @@ export async function runSelfHealingQuery<TResult>(
         durationMs,
       });
 
-      // Security rejections abort immediately — NEVER retry blocked SQL
+      // Security rejections abort immediately; NEVER retry blocked SQL
       return {
         status: "blocked",
         finalSql: synthRes.sql,

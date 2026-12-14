@@ -400,7 +400,7 @@ export function ResultViewer({
         <div className="flex items-center gap-2 border-b border-slate-800 bg-slate-950/70 px-3.5 py-1.5 text-[11px] text-slate-400">
           <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-slate-400" aria-hidden="true" />
           <span>
-            Showing previous verified result — the blocked query was never executed against DuckDB.
+            Showing previous verified result; the blocked query was never executed against DuckDB.
           </span>
         </div>
       )}

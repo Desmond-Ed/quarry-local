@@ -1,6 +1,6 @@
-# QuarryLocal — Complete Master Specification (v1.0)
+# QuarryLocal: Complete Master Specification (v1.0)
 
-**Project:** QuarryLocal (`quarry-local`) — Open-Source Zero-Backend "Chat With Your Data" Workbench (DuckDB-WASM + SQL AST Guardrails + Bounded Self-Healing Loop)
+**Project:** QuarryLocal (`quarry-local`), Open-Source Zero-Backend "Chat With Your Data" Workbench (DuckDB-WASM + SQL AST Guardrails + Bounded Self-Healing Loop)
 
 **Compute Engine:** Browser-native `@duckdb/duckdb-wasm` Web Worker + Apache Arrow + `node-sql-parser`
 
