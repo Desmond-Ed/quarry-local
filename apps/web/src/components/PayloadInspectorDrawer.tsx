@@ -88,7 +88,7 @@ export function PayloadInspectorDrawer({
                 No outbound synthesis calls yet.
               </p>
               <p className="mt-1 text-slate-400">
-                Run a Natural Language query to inspect the exact schema-only JSON transmitted to the stateless proxy.
+                Run an Ask in English query to inspect the exact schema-only JSON transmitted to the stateless proxy.
               </p>
             </div>
           ) : (

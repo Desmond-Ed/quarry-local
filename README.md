@@ -4,7 +4,7 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://quarry-local.sluicewall.workers.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Zero-Backend "Chat With Your Data" Workbench** powered by **DuckDB-WASM**, **Dual-Layer SQL AST Guardrails**, **Zero-Row Schema Serialization**, and a **Bounded Self-Healing Agent Loop** — running with **$0 server compute** because the user's browser is the analytical engine.
+**Zero-Upload, Local-First "Chat With Your Data" Workbench** powered by **DuckDB-WASM**, **Dual-Layer SQL AST Guardrails**, **Zero-Row Schema Serialization**, and a **Bounded Self-Healing Agent Loop** — running with **$0 analytical server compute** because all query execution stays inside the user's browser.
 
 ---
 
@@ -14,7 +14,7 @@
 - **Stateless Schema-Only Proxy (Cloudflare Workers + Hono):** https://quarry-local-proxy.sluicewall.workers.dev
 - **GitHub Repository:** https://github.com/Desmond-Ed/quarry-local
 
-> **Optional Live LLM Configuration:** The deployed proxy runs out-of-the-box in zero-cost `offline-deterministic` schema-only mode (`LLM_API_KEY` unset). To enable live LLM synthesis via Groq / OpenAI-compatible providers, configure the secret with Wrangler (never commit keys):
+> **Offline-Deterministic vs. Live LLM Mode:** The deployed proxy runs out-of-the-box in zero-cost `offline-deterministic` schema-only mode (`LLM_API_KEY` unset). To enable live LLM SQL synthesis via OpenAI-compatible or Groq providers, configure the secret with Wrangler (never commit keys):
 > ```bash
 > pnpm --filter @quarrylocal/proxy exec wrangler secret put LLM_API_KEY
 > ```
@@ -29,14 +29,13 @@ flowchart LR
     Duck -->|"Extract Schema Profile ONLY\n(Columns, Types, Cardinality)"| Agent["Browser Agent Controller\n(Bounded Self-Healing Loop <= 2 Retries)"]
 
     Agent -->|"POST /api/v1/synthesize\n(Question + Schema Profile Only)"| Proxy["Stateless LLM Proxy\n(Cloudflare Workers + Hono)"]
-    Proxy <-->|"Structured SQL + ChartSpec"| LLM["Free LLM Pool\n(Google AI Studio / Groq / CordonRelay)"]
+    Proxy <-->|"Structured SQL + ChartSpec"| LLM["Offline Deterministic Synthesizer\nor Optional Live LLM Provider"]
 
     Proxy -->|"Candidate SQL"| AST["Dual-Layer SQL AST Guardrail\n(node-sql-parser + Blocked Pragmas/Functions)"]
-    AST -->|"REJECTED (DDL/DML/HTTP/FS)"| Block["Deterministic Block + Explain"]
+    AST -->|"REJECTED (DDL/DML/HTTP/FS)"| Block["Deterministic Block + Explain\n(0 Retries)"]
     AST -->|"VERIFIED READ-ONLY SELECT"| Duck
     Duck -->|"DuckDB Execution Error"| Agent
-    Duck -->|"Arrow Table Result (< 50ms)"| UI["Interactive Grid + Auto-Chart UI\n(Cloudflare Pages + React + Recharts)"]
-    UI -.->|"Optional Saved Queries / Eval Runs\n(Zero User Data)"| Neon[("Neon Free Postgres")]
+    Duck -->|"Arrow Table Result (< 50ms)"| UI["Interactive Grid + Auto-Chart UI\n(React + Tailwind + Recharts)"]
 ```
 
 ---
@@ -96,4 +95,3 @@ pnpm --filter @quarrylocal/web build
 ## Documentation
 - [Security & Privacy Threat Model](docs/SECURITY.md)
 - [Architecture & Engineering Trade-Offs](docs/TRADEOFFS.md)
-- [Master Specification](plans/full-spec.md)
