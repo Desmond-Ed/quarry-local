@@ -65,6 +65,8 @@ export function DatasetSidebar({
         </div>
 
         <input
+          id="dataset-file-upload"
+          name="datasetFile"
           ref={inputRef}
           type="file"
           accept=".csv,.json,.ndjson,.jsonl,.parquet"
@@ -94,6 +96,8 @@ export function DatasetSidebar({
             aria-hidden="true"
           />
           <input
+            id="column-filter-input"
+            name="columnFilter"
             type="text"
             value={filterText}
             onChange={(e) => setFilterText(e.target.value)}
