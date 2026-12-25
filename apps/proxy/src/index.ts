@@ -63,6 +63,15 @@ function isOriginAllowed(origin: string, allowedOrigins: string[]): boolean {
 
 const app = new Hono<{ Bindings: ProxyEnv }>();
 
+app.use("*", async (c, next) => {
+  await next();
+  c.header("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  c.header("X-Content-Type-Options", "nosniff");
+  c.header("X-Frame-Options", "DENY");
+  c.header("Referrer-Policy", "strict-origin-when-cross-origin");
+  c.header("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
+});
+
 // Strict Origin CORS enforcement
 app.use("/api/*", async (c, next) => {
   const origin = c.req.header("Origin");
